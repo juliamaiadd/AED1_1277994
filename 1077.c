@@ -1,6 +1,6 @@
 /* 
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
-Nome        : Julia Maia
+Nome        : Julia Maia de Deus
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1077
 Data        : 10/11/2026
@@ -14,8 +14,7 @@ Uso de IA   : Para verificacao de erros.
 
 #define MAX 400
 
-// retorna a precedencia de um operador
-// quanto maior o numero, maior a prioridade
+// retorna a precedencia de um operador, quanto maior o numero, maior a prioridade
 int precedencia(char op) {
     if (op == '^') return 3;
     if (op == '*' || op == '/') return 2;
@@ -85,7 +84,7 @@ int main(void) {
             }
         }
 
-        // ao final, desempilha tudo que sobrou
+        // desempilha tudo que sobrou
         while (topo >= 0) {
             saida[posSaida++] = pilha[topo--];
         }
