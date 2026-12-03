@@ -1,6 +1,6 @@
 /* 
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
-Nome        : Julia Maia
+Nome        : Julia Maia de Deus
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1062
 Data        : 10/11/2026
