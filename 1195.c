@@ -28,8 +28,7 @@ no *criar_no(int valor) {
     return novo;
 }
 
-/* insere um valor na arvore binaria de busca de forma recursiva
-   se a raiz for nula, cria o no; caso contrario, compara e desce */
+/* insere um valor na arvore binaria de busca de forma recursiva */
 no *inserir(no *raiz, int valor) {
     if (raiz == NULL) {
         return criar_no(valor);
@@ -56,8 +55,7 @@ void prefixo(no *raiz, int *primeiro) {
     prefixo(raiz->direita, primeiro);
 }
 
-/* percurso infixo: esquerda, raiz, direita
-   imprime os valores em ordem crescente */
+/* percurso infixo: esquerda, raiz, direita */
 void infixo(no *raiz, int *primeiro) {
     if (raiz == NULL) return;
     infixo(raiz->esquerda, primeiro);
