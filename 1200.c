@@ -4,7 +4,7 @@ Nome        : Julia Maia de Deus
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1200
 Data        : 02/12/2026
-Objetivo    : Implementar uma arvore binaria de pesquisa que suporta inserção de caracteres, pesquisa de existência, e exibição dos elementos pelos percursos infixo, prefixo e posfixo.
+Objetivo    : Implementar uma arvore binaria de busca que suporta inserção de caracteres, pesquisa de existência, e exibição dos elementos pelos percursos infixo, prefixo e posfixo.
 Dificuldade : Pesquisar elementos na arvore.
 Uso de IA   : Para verificacao de erros.
 */
