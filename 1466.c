@@ -5,7 +5,7 @@ Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1466
 Data        : 07/12/2026
 Objetivo    : construir uma arvore binaria de busca com os valores recebidos e imprimir seus elementos utilizando o percurso em largura (BFS), visitando os nodos nivel por nivel.
-Dificuldade : interpretar o posfixo a partir do prefixo e infixo
+Dificuldade : implementar o bfs
 Uso de IA   : Para verificacao de erros.
 */
 #include <stdio.h>
